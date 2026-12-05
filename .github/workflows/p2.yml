@@ -1,6 +1,6 @@
 name: Test 
 
-on: push: 
+on: push
 
 jobs:
   ci:
@@ -11,4 +11,4 @@ jobs:
    run: docker build -t test_1
    name: cont 
    run: docker run -d -p 8080:81 my_site_1
-   
+
