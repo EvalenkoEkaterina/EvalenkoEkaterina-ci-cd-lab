@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Lint HTML
-        run: npx --yes htmlhint index.html
+        run: npx --yes htmlhint index.html #npx	запускает инструмент из экосистемы npm --yes	автоматически подтверждает установку пакета при необходимости htmlhint	Линтер, проверяющий HTML
       - name: Build Docker image
         run: docker build -t my-site .
       - name: Smoke test container
