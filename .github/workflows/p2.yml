@@ -1,0 +1,14 @@
+name: Test 
+
+on: push: 
+
+jobs:
+  ci:
+   uses: actions/checkout@v4 
+   name: Lint 
+   run: npx --yes htmlhint index.html 
+   name: Build
+   run: docker build -t test_1
+   name: cont 
+   run: docker run -d -p 8080:81 my_site_1
+   
