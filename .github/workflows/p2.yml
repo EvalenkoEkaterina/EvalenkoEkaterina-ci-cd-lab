@@ -13,4 +13,6 @@ jobs:
         run: docker build -t test_1
       - name: cont 
         run: docker run -d -p 8080:81 my_site_1 test_1
+      - name: stop
+        run: docker stop my_site_1
 
